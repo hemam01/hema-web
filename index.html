@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>M.Hema | Full-Stack Developer</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" role="banner">
+    <div class="container nav-inner">
+      <a href="#hero" class="logo" aria-label="M.Hema home">MH</a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO ===== -->
+    <section id="hero" class="hero" aria-labelledby="hero-heading">
+      <div class="hero-bg-shape" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="hero-greeting">Hi, I'm</p>
+          <h1 id="hero-heading">M.Hema</h1>
+          <h2 class="hero-title">AI & Web Developer</h2>
+          <p class="hero-bio">
+            Developing skills in <span class="highlight">Artificial Intelligence</span> and <span class="highlight">Machine Learning</span>.
+            I build intelligent, data-driven applications and explore the future of AI-powered solutions.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat"><strong>3+</strong><span>Years Exp.</span></div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat"><strong>20+</strong><span>Projects</span></div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat"><strong>10+</strong><span>Clients</span></div>
+          </div>
+        </div>
+        <div class="hero-photo" aria-hidden="true">
+          <div class="photo-circle">
+            <div class="avatar-monogram" aria-label="M.Hema profile">
+              <span class="avatar-initials">MH</span>
+              <div class="avatar-ring-1" aria-hidden="true"></div>
+              <div class="avatar-ring-2" aria-hidden="true"></div>
+            </div>
+          </div>
+          <div class="floating-badge badge-react">Python</div>
+          <div class="floating-badge badge-node">AI / ML</div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-down" aria-label="Scroll to About section">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+      </a>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section id="about" class="section about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">About</span>
+          <h2 id="about-heading">About Me</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              I'm a software developer with <strong>3+ years of experience</strong> building web applications.
+              I enjoy creating clean, responsive, and accessible user experiences while solving real-world business problems.
+            </p>
+            <p>
+              My passion lies in crafting elegant solutions from complex requirements — from designing intuitive UIs to building robust backend APIs and everything in between.
+            </p>
+            <ul class="about-details">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span>Bangalore, India</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+                <span>3+ Years Experience</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+                <span>Available for Freelance & Full-time</span>
+              </li>
+            </ul>
+            <a href="#contact" class="btn btn-primary">Get In Touch</a>
+          </div>
+          <div class="about-cards">
+            <div class="about-card">
+              <div class="about-card-icon" aria-hidden="true">🎨</div>
+              <h3>Frontend</h3>
+              <p>Building pixel-perfect, responsive UIs with React and modern CSS.</p>
+            </div>
+            <div class="about-card">
+              <div class="about-card-icon" aria-hidden="true">⚙️</div>
+              <h3>Backend</h3>
+              <p>Designing scalable REST APIs and microservices with Node.js.</p>
+            </div>
+            <div class="about-card">
+              <div class="about-card-icon" aria-hidden="true">🗄️</div>
+              <h3>Database</h3>
+              <p>Modeling data with MongoDB and PostgreSQL for reliable storage.</p>
+            </div>
+            <div class="about-card">
+              <div class="about-card-icon" aria-hidden="true">☁️</div>
+              <h3>DevOps</h3>
+              <p>Deploying and managing apps on AWS, Docker, and CI/CD pipelines.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section id="skills" class="section skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Skills</span>
+          <h2 id="skills-heading">Technical Skills</h2>
+        </div>
+        <div class="skills-grid">
+
+          <div class="skill-category">
+            <h3 class="skill-cat-title">
+              <span class="skill-cat-icon" aria-hidden="true">🖥️</span> Frontend
+            </h3>
+            <div class="badge-list">
+              <span class="badge">HTML5</span>
+              <span class="badge">CSS3</span>
+              <span class="badge">JavaScript</span>
+              <span class="badge">TypeScript</span>
+              <span class="badge">React</span>
+              <span class="badge">Next.js</span>
+              <span class="badge">Tailwind CSS</span>
+            </div>
+          </div>
+
+          <div class="skill-category">
+            <h3 class="skill-cat-title">
+              <span class="skill-cat-icon" aria-hidden="true">🔧</span> Backend
+            </h3>
+            <div class="badge-list">
+              <span class="badge">Node.js</span>
+              <span class="badge">Express.js</span>
+              <span class="badge">Python</span>
+              <span class="badge">REST APIs</span>
+              <span class="badge">GraphQL</span>
+            </div>
+          </div>
+
+          <div class="skill-category">
+            <h3 class="skill-cat-title">
+              <span class="skill-cat-icon" aria-hidden="true">🗄️</span> Database
+            </h3>
+            <div class="badge-list">
+              <span class="badge">MongoDB</span>
+              <span class="badge">PostgreSQL</span>
+              <span class="badge">MySQL</span>
+              <span class="badge">Redis</span>
+            </div>
+          </div>
+
+          <div class="skill-category">
+            <h3 class="skill-cat-title">
+              <span class="skill-cat-icon" aria-hidden="true">🛠️</span> Tools & DevOps
+            </h3>
+            <div class="badge-list">
+              <span class="badge">Git</span>
+              <span class="badge">Docker</span>
+              <span class="badge">AWS</span>
+              <span class="badge">CI/CD</span>
+              <span class="badge">Linux</span>
+              <span class="badge">Figma</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section id="projects" class="section projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Work</span>
+          <h2 id="projects-heading">Featured Projects</h2>
+        </div>
+        <div class="projects-grid">
+
+          <article class="project-card">
+            <div class="project-image" aria-hidden="true">
+              <div class="project-img-placeholder img-1">
+                <span>🛒</span>
+              </div>
+              <div class="project-overlay">
+                <a href="#" class="btn btn-sm" aria-label="View E-Commerce Platform live demo">Live Demo</a>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>E-Commerce Platform</h3>
+              <p>Full-featured online shopping application with cart, checkout, and payment integration using Stripe.</p>
+              <div class="project-tags">
+                <span>React</span><span>Node.js</span><span>MongoDB</span><span>Stripe</span>
+              </div>
+              <div class="project-links">
+                <a href="#" aria-label="E-Commerce Platform GitHub repository">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.54-1.38-1.33-1.74-1.33-1.74-1.08-.74.08-.73.08-.73 1.2.09 1.83 1.23 1.83 1.23 1.07 1.83 2.8 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.17 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 3-.4c1.02 0 2.04.14 3 .4 2.28-1.55 3.29-1.23 3.29-1.23.66 1.65.25 2.87.12 3.17.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                  GitHub
+                </a>
+                <a href="#" aria-label="E-Commerce Platform live demo">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                  Live Demo
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image" aria-hidden="true">
+              <div class="project-img-placeholder img-2">
+                <span>📋</span>
+              </div>
+              <div class="project-overlay">
+                <a href="#" class="btn btn-sm" aria-label="View Task Manager live demo">Live Demo</a>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>Task Manager App</h3>
+              <p>A collaborative project management tool with real-time updates, drag-and-drop boards, and team chat.</p>
+              <div class="project-tags">
+                <span>React</span><span>Socket.io</span><span>Express</span><span>PostgreSQL</span>
+              </div>
+              <div class="project-links">
+                <a href="#" aria-label="Task Manager GitHub repository">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.54-1.38-1.33-1.74-1.33-1.74-1.08-.74.08-.73.08-.73 1.2.09 1.83 1.23 1.83 1.23 1.07 1.83 2.8 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.17 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 3-.4c1.02 0 2.04.14 3 .4 2.28-1.55 3.29-1.23 3.29-1.23.66 1.65.25 2.87.12 3.17.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                  GitHub
+                </a>
+                <a href="#" aria-label="Task Manager live demo">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                  Live Demo
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image" aria-hidden="true">
+              <div class="project-img-placeholder img-3">
+                <span>📊</span>
+              </div>
+              <div class="project-overlay">
+                <a href="#" class="btn btn-sm" aria-label="View Analytics Dashboard live demo">Live Demo</a>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>Analytics Dashboard</h3>
+              <p>Real-time data visualization dashboard with charts, filters, and exportable reports for business insights.</p>
+              <div class="project-tags">
+                <span>Next.js</span><span>Python</span><span>Redis</span><span>Chart.js</span>
+              </div>
+              <div class="project-links">
+                <a href="#" aria-label="Analytics Dashboard GitHub repository">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.54-1.38-1.33-1.74-1.33-1.74-1.08-.74.08-.73.08-.73 1.2.09 1.83 1.23 1.83 1.23 1.07 1.83 2.8 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.17 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 3-.4c1.02 0 2.04.14 3 .4 2.28-1.55 3.29-1.23 3.29-1.23.66 1.65.25 2.87.12 3.17.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                  GitHub
+                </a>
+                <a href="#" aria-label="Analytics Dashboard live demo">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                  Live Demo
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image" aria-hidden="true">
+              <div class="project-img-placeholder img-4">
+                <span>💬</span>
+              </div>
+              <div class="project-overlay">
+                <a href="#" class="btn btn-sm" aria-label="View Chat Application live demo">Live Demo</a>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>Real-time Chat App</h3>
+              <p>Feature-rich messaging platform with rooms, file sharing, emoji reactions, and end-to-end encryption.</p>
+              <div class="project-tags">
+                <span>React</span><span>Node.js</span><span>Socket.io</span><span>MongoDB</span>
+              </div>
+              <div class="project-links">
+                <a href="#" aria-label="Chat Application GitHub repository">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.54-1.38-1.33-1.74-1.33-1.74-1.08-.74.08-.73.08-.73 1.2.09 1.83 1.23 1.83 1.23 1.07 1.83 2.8 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.17 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 3-.4c1.02 0 2.04.14 3 .4 2.28-1.55 3.29-1.23 3.29-1.23.66 1.65.25 2.87.12 3.17.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                  GitHub
+                </a>
+                <a href="#" aria-label="Chat Application live demo">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                  Live Demo
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image" aria-hidden="true">
+              <div class="project-img-placeholder img-5">
+                <span>🏥</span>
+              </div>
+              <div class="project-overlay">
+                <a href="#" class="btn btn-sm" aria-label="View Health Tracker live demo">Live Demo</a>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>Health Tracker</h3>
+              <p>Personal health monitoring app with workout logging, nutrition tracking, and progress visualization.</p>
+              <div class="project-tags">
+                <span>React Native</span><span>Express</span><span>PostgreSQL</span>
+              </div>
+              <div class="project-links">
+                <a href="#" aria-label="Health Tracker GitHub repository">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.54-1.38-1.33-1.74-1.33-1.74-1.08-.74.08-.73.08-.73 1.2.09 1.83 1.23 1.83 1.23 1.07 1.83 2.8 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.17 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 3-.4c1.02 0 2.04.14 3 .4 2.28-1.55 3.29-1.23 3.29-1.23.66 1.65.25 2.87.12 3.17.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                  GitHub
+                </a>
+                <a href="#" aria-label="Health Tracker live demo">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                  Live Demo
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image" aria-hidden="true">
+              <div class="project-img-placeholder img-6">
+                <span>🤖</span>
+              </div>
+              <div class="project-overlay">
+                <a href="#" class="btn btn-sm" aria-label="View AI Blog Generator live demo">Live Demo</a>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>AI Blog Generator</h3>
+              <p>AI-powered content creation platform that generates SEO-optimized blog posts from simple prompts.</p>
+              <div class="project-tags">
+                <span>Next.js</span><span>Python</span><span>OpenAI</span><span>MongoDB</span>
+              </div>
+              <div class="project-links">
+                <a href="#" aria-label="AI Blog Generator GitHub repository">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.54-1.38-1.33-1.74-1.33-1.74-1.08-.74.08-.73.08-.73 1.2.09 1.83 1.23 1.83 1.23 1.07 1.83 2.8 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.17 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 3-.4c1.02 0 2.04.14 3 .4 2.28-1.55 3.29-1.23 3.29-1.23.66 1.65.25 2.87.12 3.17.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                  GitHub
+                </a>
+                <a href="#" aria-label="AI Blog Generator live demo">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                  Live Demo
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== EXPERIENCE ===== -->
+    <section id="experience" class="section experience" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Journey</span>
+          <h2 id="experience-heading">Experience & Education</h2>
+        </div>
+        <div class="timeline-wrapper">
+
+          <div class="timeline-col">
+            <h3 class="timeline-col-title">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+              Work Experience
+            </h3>
+
+            <div class="timeline">
+              <div class="timeline-item">
+                <div class="timeline-dot" aria-hidden="true"></div>
+                <div class="timeline-content">
+                  <div class="timeline-meta">
+                    <span class="timeline-period">2023 – Present</span>
+                    <span class="timeline-badge current">Current</span>
+                  </div>
+                  <h4>Software Engineer</h4>
+                  <p class="timeline-company">ABC Technologies</p>
+                  <ul class="timeline-points">
+                    <li>Developed customer-facing web applications used by 50K+ users.</li>
+                    <li>Improved application performance by 40% through code optimization.</li>
+                    <li>Led migration from monolith to microservices architecture.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-dot" aria-hidden="true"></div>
+                <div class="timeline-content">
+                  <div class="timeline-meta">
+                    <span class="timeline-period">2021 – 2023</span>
+                  </div>
+                  <h4>Junior Developer</h4>
+                  <p class="timeline-company">XYZ Solutions</p>
+                  <ul class="timeline-points">
+                    <li>Built and maintained React-based dashboards for analytics.</li>
+                    <li>Integrated third-party APIs for payment and shipping services.</li>
+                    <li>Collaborated with design team to implement UI/UX improvements.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-dot" aria-hidden="true"></div>
+                <div class="timeline-content">
+                  <div class="timeline-meta">
+                    <span class="timeline-period">2020 – 2021</span>
+                  </div>
+                  <h4>Intern – Frontend Developer</h4>
+                  <p class="timeline-company">StartupHub</p>
+                  <ul class="timeline-points">
+                    <li>Built reusable UI components in React.</li>
+                    <li>Fixed cross-browser compatibility issues.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-col">
+            <h3 class="timeline-col-title">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 4 3 6 3s6-1 6-3v-5"/></svg>
+              Education
+            </h3>
+
+            <div class="timeline">
+              <div class="timeline-item">
+                <div class="timeline-dot" aria-hidden="true"></div>
+                <div class="timeline-content">
+                  <div class="timeline-meta">
+                    <span class="timeline-period">2017 – 2021</span>
+                  </div>
+                  <h4>B.Tech in Computer Science</h4>
+                  <p class="timeline-company">RV College of Engineering, Bangalore</p>
+                  <ul class="timeline-points">
+                    <li>CGPA: 8.7 / 10</li>
+                    <li>Final year project: Smart Campus IoT System.</li>
+                    <li>President of the Web Dev Club.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-dot" aria-hidden="true"></div>
+                <div class="timeline-content">
+                  <div class="timeline-meta">
+                    <span class="timeline-period">2022</span>
+                  </div>
+                  <h4>AWS Certified Developer – Associate</h4>
+                  <p class="timeline-company">Amazon Web Services</p>
+                  <ul class="timeline-points">
+                    <li>Certified in cloud architecture and deployment.</li>
+                    <li>Expertise in Lambda, S3, EC2, and RDS.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-dot" aria-hidden="true"></div>
+                <div class="timeline-content">
+                  <div class="timeline-meta">
+                    <span class="timeline-period">2021</span>
+                  </div>
+                  <h4>Meta Front-End Developer Certificate</h4>
+                  <p class="timeline-company">Coursera / Meta</p>
+                  <ul class="timeline-points">
+                    <li>Completed 9-course professional certificate.</li>
+                    <li>Specialized in React and responsive design.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="section contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Contact</span>
+          <h2 id="contact-heading">Get In Touch</h2>
+          <p class="section-sub">Have a project in mind or just want to say hi? My inbox is always open.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <a href="mailto:hema.25bsccs@kprcas.ac.in" class="contact-item">
+              <div class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              </div>
+              <div>
+                <p class="contact-label">Email</p>
+                <p class="contact-value">hema.25bsccs@kprcas.ac.in</p>
+              </div>
+            </a>
+            <a href="https://linkedin.com/in/mhema" target="_blank" rel="noopener noreferrer" class="contact-item">
+              <div class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              </div>
+              <div>
+                <p class="contact-label">LinkedIn</p>
+                <p class="contact-value">linkedin.com/in/mhema</p>
+              </div>
+            </a>
+            <a href="https://github.com/mhema" target="_blank" rel="noopener noreferrer" class="contact-item">
+              <div class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.54-1.38-1.33-1.74-1.33-1.74-1.08-.74.08-.73.08-.73 1.2.09 1.83 1.23 1.83 1.23 1.07 1.83 2.8 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.17 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 3-.4c1.02 0 2.04.14 3 .4 2.28-1.55 3.29-1.23 3.29-1.23.66 1.65.25 2.87.12 3.17.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </div>
+              <div>
+                <p class="contact-label">GitHub</p>
+                <p class="contact-value">github.com/mhema</p>
+              </div>
+            </a>
+          </div>
+
+          <form class="contact-form" novalidate aria-label="Contact form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required autocomplete="name" />
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="your@email.com" required autocomplete="email" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="What's this about?" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              Send Message
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer-inner">
+      <p>Designed & Built by <strong>M.Hema</strong></p>
+      <div class="footer-links">
+        <a href="https://github.com/mhema" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.54-1.38-1.33-1.74-1.33-1.74-1.08-.74.08-.73.08-.73 1.2.09 1.83 1.23 1.83 1.23 1.07 1.83 2.8 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.17 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 3-.4c1.02 0 2.04.14 3 .4 2.28-1.55 3.29-1.23 3.29-1.23.66 1.65.25 2.87.12 3.17.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+        </a>
+        <a href="https://linkedin.com/in/mhema" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+        <a href="mailto:hema.25bsccs@kprcas.ac.in" aria-label="Send email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
